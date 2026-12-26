@@ -1,0 +1,61 @@
+{
+ "source": "台灣電力公司 政府資料開放平臺（今日電力資訊、各機組發電量）",
+ "fetchedAt": "2026-12-26T10:20:41.853Z",
+ "load": {
+  "currMW": 28146,
+  "utilPct": 83,
+  "supplyMW": 33715,
+  "peakMW": 29500,
+  "reserveMW": 4215,
+  "reservePct": 14.29,
+  "indicator": "G",
+  "peakRange": "13:00-16:00",
+  "publish": "115.12.26(六)18:10"
+ },
+ "gen": {
+  "time": "2026-12-26T18:10:00",
+  "totalMW": 28146,
+  "mix": [
+   {
+    "key": "coal",
+    "label": "燃煤",
+    "mw": 6408
+   },
+   {
+    "key": "cogen",
+    "label": "汽電共生",
+    "mw": 1086
+   },
+   {
+    "key": "gas",
+    "label": "燃氣",
+    "mw": 14178
+   },
+   {
+    "key": "oil",
+    "label": "燃油",
+    "mw": 324
+   },
+   {
+    "key": "wind",
+    "label": "風力",
+    "mw": 4452
+   },
+   {
+    "key": "hydro",
+    "label": "水力",
+    "mw": 427
+   },
+   {
+    "key": "other",
+    "label": "其他再生",
+    "mw": 44
+   },
+   {
+    "key": "storage",
+    "label": "儲能",
+    "mw": 1227
+   }
+  ]
+ }
+}
